@@ -11,6 +11,34 @@ if it beat a simple baseline on held-out data, and where nothing did, the baseli
 
 ---
 
+## Screenshots
+
+![AltInvest dashboard](docs/screenshots/dashboard.png)
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/discover.png" alt="Discover page"><br><b>Discover</b>: every covered asset, with filters</td>
+    <td width="50%"><img src="docs/screenshots/asset-btc.png" alt="Bitcoin asset page"><br><b>Asset page</b>: price history and the 30-day volatility cone</td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/nft-collection.png" alt="Pudgy Penguins NFT collection page"><br><b>NFT collection</b>: AAI score and floor history</td>
+    <td><img src="docs/screenshots/sentiment.png" alt="Sentiment Hub"><br><b>Sentiment</b>: crypto and NFT market mood over time</td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/portfolio.png" alt="Portfolio page"><br><b>Portfolio</b>: balance, profit and loss, allocation</td>
+    <td><img src="docs/screenshots/compare.png" alt="Compare page with BTC, ETH and SOL"><br><b>Compare</b>: assets side by side</td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/alerts.png" alt="Alerts page"><br><b>Alerts</b>: price, AAI, sentiment and risk rules</td>
+    <td><img src="docs/screenshots/landing.png" alt="Landing page"><br><b>Landing page</b></td>
+  </tr>
+</table>
+
+Captured at 1440×900 from a local development stack signed in as the seeded demo trader
+([db/seed_demo_trader.py](db/seed_demo_trader.py)), so the portfolio and alerts are sample data.
+
+---
+
 ## What's in the app
 
 | Page | What it does |
